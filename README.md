@@ -17,3 +17,9 @@ Currently learning:
 - OOP and SOLID
 - Async programming
 - GenAI application development
+
+## Future Goals
+
+- Build GenAI applications
+- Understand LLM integrations
+- Learn production deployment
